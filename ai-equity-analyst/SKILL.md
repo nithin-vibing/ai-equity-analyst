@@ -64,7 +64,7 @@ it. If web access isn't available, fall back to `Not found in provided docs`.
 ## Workflow
 
 1. **Identify the business in one line** — "explain it to a 10-year-old." What does it sell, how does it make money? `[Investor PPT / opening concall remarks]`
-2. **Run the gate (Initial Mental Checks).** Government ownership, market cap band (₹1,000–50,000 Cr sweet spot), profitable last 5–7 years, ROE, secular vs cyclical. If a hard knock-out fails → reject and stop here.
+2. **Run the gate (Initial Mental Checks).** Government ownership, market cap band (₹1,000–50,000 Cr sweet spot), recently profitable (a short track record for a newly-listed company is fine — don't over-weight it), ROE, secular vs cyclical. If a hard knock-out fails → reject and stop here.
 3. **Read the documents the efficient way.** Follow the technique in `references/reading-the-docs.md` (opening CEO remarks, then Ctrl-F for Volume / Growth / CAPEX / Dividend / Capacity). Pull verbatim quotes as you go — you will need them for citations.
 4. **Fill gaps from authoritative public sources.** List the checklist datapoints the docs don't cover, then look them up per the "Data enrichment" section (screener.in, the company's official/IR website, BSE/NSE). Cite each with an as-of date and mark it as external.
 5. **Fill the checklist scorecard** — the ~34-row grid in `references/checklist-framework.md`. Each row: value, status (Pass / Watch / Fail), signal label, citation.
@@ -83,7 +83,7 @@ Look these up, but stay disciplined.
 
 **Approved sources, in order of precedence:**
 1. **The company's own filings** (provided PPT / concall / earnings update) — always primary; nothing overrides them.
-2. **screener.in** — for market cap, multi-year financials and ratios (ROE/ROCE/OPM history, sales/PAT CAGR), shareholding trend, promoter pledge, and the peer/sector comparison.
+2. **screener.in** — for market cap, multi-year financials and ratios (ROE/ROCE/OPM history, sales/PAT CAGR), shareholding trend, promoter pledge, and the peer/sector comparison. If the name-slug URL (`screener.in/company/AFCOM/`) returns 404, use the **exchange-code URL** instead: `screener.in/company/<BSE-code>/` (e.g. `screener.in/company/544224/`). Append `/consolidated/` for consolidated numbers.
 3. **The company's official website / investor-relations page**, and **BSE/NSE** — for business-model and segment detail, board/promoter info, and announcements (turnaround triggers, block deals).
 4. **General knowledge** — last resort only, for broad sector/industry context, and must be labelled `[unverified]`.
 

@@ -31,7 +31,7 @@ Run these first. A hard failure means reject and stop.
 | 1 | Do I understand / relate to the product? | Can explain the model to a 10-year-old | No (but a real warning) |
 | 2 | Market cap | ₹1,000–50,000 Cr ("a small fish in an ocean"). Large caps don't create wealth for a small retail investor; small caps need monitoring | **Yes** if a mega-cap with no headroom |
 | 3 | Government ownership / government buyers | None. "The stock market does not work on a welfare model." | **Yes** if govt-owned or govt is the main buyer |
-| 4 | Losses in any of last 5–7 years? | No losses | **Yes** if chronically loss-making (unless a clean turnaround thesis — see §6) |
+| 4 | Recently profitable? | Profitable in recent quarters/years. A short history (e.g. recently listed) is fine — **don't over-weight track-record length**; recent and current profitability is what matters. | **Yes** only if *currently/chronically* loss-making with no turnaround thesis (see §6) |
 | 5 | ROE | High and stable. ROE is the "root and trunk" — sign of quality mgmt, free cash flow, good governance | **Yes** if structurally low ROE with no path up |
 | 6 | Sales trajectory | Up every year for 5–7 yrs; check latest QoQ and YoY | No, but weak growth is a major strike |
 | 7 | Secular or cyclical? | Prefer **secular**. Judge by ROCE/ROE fluctuation over the last decade. Sell cyclicals at *high* ROE, not low | No |

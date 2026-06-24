@@ -24,7 +24,7 @@ citation; commentary-based claims carry a verbatim quote and a Hard/Soft/Spin la
 |-------|---------|--------|----------|
 | Government ownership | … | Pass/Fail | … |
 | Market cap band (₹1,000–50,000 Cr) | … | Pass/Fail | … |
-| Profitable last 5–7 yrs | … | Pass/Fail | … |
+| Recently profitable (short history OK) | … | Pass/Fail | … |
 | ROE level | … | Pass/Watch/Fail | … |
 | Secular vs cyclical | … | Pass/Watch | … |
 
@@ -109,7 +109,7 @@ Hunt the gap between Soft/Spin commentary and Hard delivery.
 |-------|---------|--------|----------|
 | Government ownership | None | Pass | `[Grid: Relationship with Government = No]` |
 | Market cap band | ₹1,904 Cr (in ₹1,000–50,000 Cr band) | Pass | `[Grid: Market Cap]` |
-| Profitable last 5–7 yrs | Profits in FY21 & FY22 | Pass | `[Slide 29, pt 4]` |
+| Recently profitable | Profits in FY21 & FY22 | Pass | `[Slide 29, pt 4]` |
 | ROE level | 55% | Pass | `[Grid: ROE]` |
 | Secular vs cyclical | Secular upswing yearly | Pass | `[Grid: Secular/Cyclical]` |
 
