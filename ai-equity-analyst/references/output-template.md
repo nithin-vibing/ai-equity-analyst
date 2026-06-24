@@ -58,14 +58,24 @@ Then the checklist verdict in one line, and **only the rows that warrant attenti
 ---
 
 ## 5. Promise vs. Delivery
-*(The spin detector — only if multiple quarters provided. Merge guidance-tracking and spin here.)*
+*(The spin detector — backward-looking; only if multiple quarters provided. Merge guidance-tracking and spin here.)*
 | Management said (quote + cite) | What happened (number/quote + cite) | Verdict |
 |---|---|---|
 | "…" `[earlier QxFYxx]` | … `[later QxFYxx]` | Delivered / Pending / Gap |
 
 ---
 
-## 6. Verdict & Open Questions
+## 6. Latest Guidance & Outlook
+*(Forward-looking — the **most recent** quarter's guidance only. This is what to track next quarter; pair it against §5's track record to judge how much to trust it.)*
+- **Revenue / growth:** {latest number or range} `[latest QxFYxx]`
+- **Margins / PAT:** {latest} `[cite]`
+- **Expansion / capex / capacity:** {latest plan + timeline} `[cite]`
+- **Other targets:** {debt, cash flow, mix, exports, etc.} `[cite]`
+- **Strategic priorities & tone:** {what they're emphasising; how firm vs hedged — and how much to discount it given the §5 track record}
+
+---
+
+## 7. Verdict & Open Questions
 **Verdict:** {BUY-quality / WATCH / REJECT} — {2–3 sentences: can it compound PAT ~25%? fit vs Ideal Business Model? the single biggest reason to own and not to own.}
 
 **Opportunity cost:** {better/worse peer comparison if available, else note none provided.}
@@ -123,7 +133,12 @@ Govt ownership: None ✓ · Mcap ₹1,904 Cr (in band) ✓ · Recently profitabl
 | "~25% run rate going forward" `[Slide 29, pt 8]` | Check vs Q3FY23+ reported sales | Pending |
 | "Stores 88 → 150 by FY25" `[Slide 29, pt 6]` | Track store count each quarter | Pending |
 
-## 6. Verdict & Open Questions
+## 6. Latest Guidance & Outlook *(Q2FY23 — to track)*
+- **Stores:** 88 → 150 by FY25 (~20-25% CAGR), new states (WB/UP/MP/Chhattisgarh) `[Slide 29, pts 6-7]`
+- **Growth:** ~25% run-rate going forward `[Slide 29, pt 8]`
+- **Tone:** confident, single-quarter track record — verify next quarter before fully trusting.
+
+## 7. Verdict & Open Questions
 **Verdict: BUY-quality.** Strong fit to the Ideal Business Model (high ROE, low capex, buy-credit/sell-cash, scalable, secular). Own it for compounding store-led growth at high ROE; the watch-out is geographic concentration + online disruption.
 **Opportunity cost:** beats Electronics Mart India on ROE and store growth; EMI also has a "Bajaj" trademark overhang. `[Slide 30]`
 **Open questions:** same-store vs new-store growth? margin trend in new states? online strategy?

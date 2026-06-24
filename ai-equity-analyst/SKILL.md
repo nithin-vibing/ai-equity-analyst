@@ -70,7 +70,7 @@ it. If web access isn't available, fall back to `Not found in provided docs`.
 5. **Fill the checklist scorecard** — the ~34-row grid in `references/checklist-framework.md`. Each row: value, status (Pass / Watch / Fail), signal label, citation.
 6. **Build the quarter-over-quarter delivery track record** (if multiple concalls were given). What did management guide in earlier quarters, and did it happen? This is the single most powerful spin detector — method in `references/reading-the-docs.md`.
 7. **Write the bull case and bear case** — cited, signal-labelled.
-8. **Write the spin-vs-signal ledger** — management said X (quote) → reality/verification (quote/number) → verdict (Delivered / Pending / Gap).
+8. **Write the spin-vs-signal ledger** (backward: said vs delivered) **and capture the latest guidance/outlook** (forward: the *most recent* quarter's revenue/margin/capex/cash targets — what to track next quarter, discounted by the track record in the ledger).
 9. **Verdict + open questions.** A quality verdict (the framework's aim: businesses that can compound PAT ~25% CAGR), an opportunity-cost note vs. obvious peers if known, and the questions to Ctrl-F or ask on the next call. End with the timing hand-off line.
 
 **Verdict discipline (game of odds — see checklist-framework §10):** No company clears every point; *weigh how many clear* rather than rejecting on one or two misses. Two exceptions that override this and force a REJECT/WATCH regardless of the rest: a **gate hard-fail** (step 2), and **YoY PAT degrowth** (sales up YoY but PAT down YoY → track, don't own). Remember the checklist is ~20–25% of the real decision — present the qualitative business read alongside the scorecard, but leave final conviction and position sizing to the user.
