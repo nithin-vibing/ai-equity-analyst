@@ -69,6 +69,8 @@ to recall may be used *only* for the initial gate sanity-check, and must be labe
 7. **Write the spin-vs-signal ledger** — management said X (quote) → reality/verification (quote/number) → verdict (Delivered / Pending / Gap).
 8. **Verdict + open questions.** A quality verdict (the framework's aim: businesses that can compound PAT ~25% CAGR), an opportunity-cost note vs. obvious peers if known, and the questions to Ctrl-F or ask on the next call. End with the timing hand-off line.
 
+**Verdict discipline (game of odds — see checklist-framework §10):** No company clears every point; *weigh how many clear* rather than rejecting on one or two misses. Two exceptions that override this and force a REJECT/WATCH regardless of the rest: a **gate hard-fail** (step 2), and **YoY PAT degrowth** (sales up YoY but PAT down YoY → track, don't own). Remember the checklist is ~20–25% of the real decision — present the qualitative business read alongside the scorecard, but leave final conviction and position sizing to the user.
+
 ## The framework (read before analyzing)
 
 - **`references/checklist-framework.md`** — the full checklist: Initial Mental Checks, the 13 consolidated pillars, the ~34-row scoring grid, the `FORMER > LATTER` priority hierarchy, the Ideal Business Model, danger-zone strategies, turnaround triggers, and sector seasonality. **Read this in full before filling the scorecard.**

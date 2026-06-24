@@ -33,6 +33,10 @@ You are juicing the documents, not reading them cover to cover.
 4. **Q&A section of the concall** — analysts probe the weak spots. The *questions* tell you where the risk is; the *quality of the answer* tells you about management. A dodged question is a signal (§5).
 5. **Stop when the checklist is clearly failing.** Do not go deeper into a business the gate has already rejected.
 
+**Reading intensity scales with results quality.** Match effort to what the numbers deserve:
+- **Strong results** → read the concall closely, "word for word" — this is where the real compounders hide and deserve the time.
+- **Weak / loss-making** → read *only* the opening remarks to learn *why* it's weak (enough to state the reason, not just "it lost money — a robot could say that"), take the clue, and move on. Don't excavate 10-year-old annual reports of a failing business.
+
 ---
 
 ## 2. The Hard / Soft / Spin test
@@ -106,7 +110,7 @@ Specific to Indian listed companies; check these for the bear case:
 
 - **Other income propping PAT** — if Other Income / Sales is meaningful and PAT growth leans on it rather than operating profit, earnings quality is low. (Row 20 of the grid.)
 - **Exceptional items** — strip them out and recompute "clean" PAT. A company that books frequent "exceptionals" is managing the optics. (Row 21.)
-- **CFO vs PAT divergence** — operating cash flow should track PAT over time. Persistent CFO << PAT suggests profits aren't converting to cash (receivables/inventory buildup, aggressive revenue recognition). (Row 22.)
+- **CFO vs PAT divergence** — operating cash flow should track PAT over time. Persistent CFO << PAT suggests profits aren't converting to cash (receivables/inventory buildup, aggressive revenue recognition). (Row 22.) **But weigh the context before condemning it:** a single half-year of weak CFO can be a deliberate *inventory build ahead of a festive/peak season* (the source cites Titan doing exactly this post-Q2). Check (a) is a strong selling season imminent? (b) does the business model justify the build? (c) what did management say when asked? A *recurring* CFO-PAT gap across years is the real red flag; a one-period, well-explained, seasonal one often isn't.
 - **Equity dilution funding "growth"** — if management's growth guidance is real but ROE is falling because of repeated equity raises/QIPs/warrants, per-share value isn't compounding. Compare guidance to `ROE × (1 − payout)`. (Row 24.)
 - **Working capital stretch** — rising receivable days / inventory days while sales are "growing" → growth may be channel stuffing or generous credit.
 - **Promoter pledging** — pledged promoter shares are a governance and forced-selling risk.

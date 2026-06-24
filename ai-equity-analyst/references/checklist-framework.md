@@ -19,6 +19,7 @@ the rare structurally strong, secular compounder.
 7. Danger-zone strategies (red flags)
 8. Sector seasonality reference
 9. Multibagger / sector-tailwind signals
+10. Operational techniques & decision logic
 
 ---
 
@@ -36,13 +37,28 @@ Run these first. A hard failure means reject and stop.
 | 6 | Sales trajectory | Up every year for 5–7 yrs; check latest QoQ and YoY | No, but weak growth is a major strike |
 | 7 | Secular or cyclical? | Prefer **secular**. Judge by ROCE/ROE fluctuation over the last decade. Sell cyclicals at *high* ROE, not low | No |
 | 8 | CAPEX requirement to grow | Low CAPEX preferred; CAPEX should be fundable from internal cash | No |
-| 9 | Dividend payout | **Low** for a growth company. High payout = "no CAPEX opportunities" = limited growth. `Growth = ROE × (1 − payout)` | No |
+| 9 | Dividend payout | **Low** for a growth company. High payout = "no CAPEX opportunities" = limited growth. (`Growth = ROE × (1 − payout)` is an *illustration only* — see note below; in practice just read top-line growth directly.) | No |
 | 10 | Ticket size / product for every customer category | Broad addressable customer base | No |
 | 11 | Operating cash flow trend (5 yrs) | Rising, and tracking PAT | No, but CFO << PAT is a red flag |
 | 12 | Large addressable market | Niche leader with huge headroom to grow | No |
 | 13 | Operating leverage | PAT growing **faster** than sales | No |
 | 14 | Quality of earnings | Clean — not propped by other income or exceptional items | No, but dirty earnings is a strike |
 | 15 | Moat | Can raise prices without losing volume; repeat customers | No, but no moat caps the thesis |
+
+### Hard rejection rules (from the worked examples)
+
+- **YoY PAT degrowth is a reject — not a "watch".** If sales grew YoY but PAT *fell* YoY, the business added shareholder equity without adding earnings on it → the stock has no reason to re-rate. A *QoQ* dip can be excused by seasonality; a *YoY* PAT decline cannot. (This is exactly why the worked example rejected Electronics Mart India despite +32% YoY sales.) Track it, don't own it.
+- **Operating leverage must actually show up.** "If there's no sales growth, earnings growth has a limit. If there *is* sales growth, earnings growth must be *higher* than sales growth." PAT growing slower than sales = the operating-leverage story is failing regardless of the narrative.
+
+### Note on the growth/ROE/dividend formula
+
+`Growth = ROE × (1 − payout)` is used **only to make one point**: a high payout ratio
+mechanically caps growth (at 100% payout, growth → 0 no matter how high ROE is). The source
+is explicit that the formula "doesn't work in reality" as a predictor. **Do not compute it as
+a forecast.** Instead: read the actual top-line growth, and use ROE-vs-growth as a
+self-funding check — e.g. a 55% ROE business does not need debt or equity dilution to fund
+25% growth, whereas a 10% ROE business guiding 25% growth must be leaning on leverage or
+dilution. That gap is the signal.
 
 ---
 
@@ -72,14 +88,14 @@ Putting everything together — score each:
 2. **Government intervention** — none.
 3. **Market capitalisation** — ₹1,000–50,000 Cr band.
 4. **Seasonality** — establish weakest quarter (see §8); don't misread a seasonally weak quarter as decline.
-5. **ROE & DuPont** — decompose: Net margin × Asset turnover × Leverage. Ideal = high ROE, asset-light, low margin, high turnover, low debt.
+5. **ROE & DuPont** — decompose: Net margin × Asset turnover × Leverage. Ideal = high ROE, asset-light, low margin, high turnover, low debt. Do the mental math: **Asset turnover ≈ ROE ÷ OPM.** For a low-margin business, a high ROE *must* be coming from high turnover — so the question becomes "how much volume can it push?" (see §10).
 6. **Growth & operating leverage** — Sales QoQ/YoY, PAT QoQ/YoY, PAT margin trend, volume vs value split, management growth estimate vs ROE (watch equity dilution).
 7. **Dividends** — low payout for a grower.
 8. **CAPEX** — expansion plans; CAPEX is inversely proportional to business size; should fund future growth.
 9. **Scalability + Brand / Low-cost producer** — a secular model needs *brand* OR *low-cost* to scale. Slight preference for low-cost scalable (low margin, high turnover) over big brand (high margin, low turnover). Gauge scalability from management commentary.
 10. **Turnaround triggers** — see §6 (only relevant for poor/low-ROE businesses).
 11. **Something "new"** — new product mix, distribution, geography, technology. New things can make the most money — or go bankrupt.
-12. **Opportunity cost** — run the checklist on competitors at the same time; own the best player in the space; the best player can change quarter to quarter.
+12. **Opportunity cost** — run the checklist on competitors at the same time; own the best player in the space; the best player can change quarter to quarter (this is a quarterly *reallocation* discipline, not buy-and-hold — see §10).
 13. **Sector tailwinds** — see §9.
 
 ---
@@ -113,9 +129,9 @@ the table to render in the report's scorecard. Each row gets: **value**, **statu
 | 19 | Value Growth | Price/mix-led — flag if growth is *only* value |
 | 20 | Other Income / Sales | Should be negligible; high = low-quality earnings |
 | 21 | Exceptional Items | Should be none; flag and strip them out |
-| 22 | CFO (H1 / period) ₹ Cr | Should track PAT; CFO << PAT is a red flag |
+| 22 | CFO (H1 / period) ₹ Cr | Should track PAT; CFO << PAT is a red flag — but check seasonality / festive inventory build + mgmt explanation before condemning (see reading-the-docs §6) |
 | 23 | CAPEX | Expansion underway? Funded how? |
-| 24 | Growth Estimation (compare with ROE) | Mgmt guidance vs `ROE × (1−payout)` — sustainable? equity dilution? |
+| 24 | Growth Estimation (compare with ROE) | Read mgmt's guidance; sanity-check it can be self-funded (high ROE funds growth without debt/dilution; low ROE + high guidance ⇒ leverage/dilution risk) |
 | 25 | New Distribution / Client Addition | Yes/No |
 | 26 | Dividend | Low payout preferred for a grower |
 | 27 | Brand + Scalability | |
@@ -186,9 +202,26 @@ For others, confirm from the transcript (`Ctrl-F "seasonality"`) or from trackin
 
 A sector has a tailwind when:
 
-1. Most companies in the space are growing faster than national GDP growth.
-2. Most managements are doing CAPEX and giving bullish commentary.
-3. Most stocks are at/near 52-week highs.
+1. The **average YoY (and ideally QoQ) sales growth** of the companies in the space exceeds national **GDP growth (~5–7% for India)**. (Counter-example from the source: FMCG volume growth is nowhere near GDP growth → no tailwind.)
+2. Most managements are doing CAPEX — concretely, count how many mention capex/capacity in their *opening commentary*; "9 out of 10" is a strong tailwind tell.
+3. Most stocks in the space are at/near 52-week highs (retail investors instinctively avoid these — that instinct is usually wrong here).
 
 Multibagger conditions: most companies in the sector growing fast, market caps still small
 (can grow on a smaller base), value migrating from unorganised to organised players.
+
+---
+
+## 10. Operational techniques & decision logic
+
+The judgment layer — how to *use* the checklist, drawn from the worked examples.
+
+### Analytical techniques
+- **DuPont mental math.** `Asset turnover ≈ ROE ÷ OPM`. A low-margin retailer/distributor with high ROE is winning on turnover, not margin. Turnover is a proxy for *volume capability* — e.g. 2× the turnover means roughly "sells 200 units for every 100 the rival sells." For such models, **obsess over the volume driver** (store count, capacity, throughput), because value/margin growth is structurally hard.
+- **Store-count / capacity growth estimate.** For scalable store or capacity models, expected revenue growth ≈ (planned new units ÷ current units). E.g. adding 20 stores on 112 ≈ 18% growth; 88→150 over two years ≈ ~25%. Then ask whether **PAT can grow *faster* than this** (operating leverage). If yes → compounder; if PAT lags → only a "track, don't buy."
+- **ROCE vs ROE.** Default to **ROE** (the shareholder's return). For a debt-free company ROCE ≈ ROE. For a **debt-laden or cyclical** company, also compute ROCE: in a leveraged upcycle ROCE rises faster than ROE, and the ROE–ROCE gap reveals how much of the return is borrowed.
+- **Negative working capital is the prize.** "Buy on credit, sell on cash" (Domino's-style). In strong distribution models the inventory often sits on the OEM's balance sheet and OEMs even co-fund new-outlet marketing — which is *why* these businesses are low-capex and high-ROE. Always check the working-capital cycle.
+
+### Decision logic
+- **Game of odds — no company is 13/13.** "There will always be something here and there." Invest when *most* points clear (think 8 of 10 favourable). **Do not reject on one or two misses**, and don't fixate on a single strong point either — weigh the whole picture. Position size should scale with how many points clear (more clears → higher conviction → larger allocation).
+- **Opportunity cost = quarterly reallocation.** Rank the peers in a space each quarter; capital goes to the **#1 player**, not #2. "Choose, then invest." When the leader changes next quarter, reallocate. With a small capital base, spreading money around guarantees mediocrity.
+- **The checklist is ~20–25% of the work.** The rest is qualitative conviction — genuinely understanding and believing the business model ("fall in love with the model in one minute"). For an analysis *tool*, surface both the hard scorecard *and* the qualitative business read clearly, but flag that final conviction and position sizing are the human's call. The numbers must still back the story.
