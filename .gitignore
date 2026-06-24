@@ -1,2 +1,5 @@
 .DS_Store
 *.skill
+
+# Company analyses — private research, never publish
+Docs/
