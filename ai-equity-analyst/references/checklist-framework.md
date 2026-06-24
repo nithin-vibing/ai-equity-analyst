@@ -12,7 +12,7 @@ the rare structurally strong, secular compounder.
 1. The gate — Initial Mental Checks (knock-outs first)
 2. The `FORMER > LATTER` priority hierarchy (the core philosophy)
 3. The 13 consolidated pillars
-4. The ~34-row scoring grid (what to fill per company)
+4. The ~38-row scoring grid (what to fill per company)
 5. The Ideal Business Model
 6. Turnaround triggers (for poor / low-ROE businesses)
 7. Danger-zone strategies (red flags)
@@ -99,11 +99,11 @@ Putting everything together — score each:
 
 ---
 
-## 4. The ~34-row scoring grid
+## 4. The ~38-row scoring grid
 
 Fill this per company, every quarter. This is the operational form of the checklist — it is
 the table to render in the report's scorecard. Each row gets: **value**, **status**
-(Pass / Watch / Fail), **signal** (Hard / Soft / Spin), and a **citation**.
+(Pass / Watch / Fail), **signal** (Hard / Soft), and a **citation**.
 
 | # | Particular | Notes / what to look for |
 |---|-----------|--------------------------|
@@ -141,6 +141,10 @@ the table to render in the report's scorecard. Each row gets: **value**, **statu
 | 32 | Leader or Supplier to Leader | Prefer direct Leader |
 | 33 | Is the company doing something "new"? | |
 | 34 | Is the sector growing faster than GDP? | Sector tailwind check (§9) |
+| 35 | Strategic clarity | Is the long-term direction coherent, or is management chasing too many bets simultaneously? Too many new initiatives at once is a danger-zone signal (§7). |
+| 36 | Capability investment timing | Is the company building capabilities *ahead* of demand (proactive) or scrambling to catch up (reactive)? Proactive = confident management; reactive = momentum-chasing. |
+| 37 | Expansion execution track record | Past announced plant/fleet/store/capacity additions — did they happen on time and at stated cost? Strategic misses are harder to disguise than financial ones. |
+| 38 | Management depth / key-person risk | Is the business dependent on 1–2 people (promoter + CFO)? Is there a leadership bench? Key-person dependency caps the "scalable model" thesis. |
 
 ---
 

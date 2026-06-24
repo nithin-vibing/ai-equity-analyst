@@ -64,14 +64,25 @@ it. If web access isn't available, fall back to `Not found in provided docs`.
 ## Workflow
 
 1. **Identify the business in one line** — "explain it to a 10-year-old." What does it sell, how does it make money? `[Investor PPT / opening concall remarks]`
-2. **Run the gate (Initial Mental Checks).** Government ownership, market cap band (₹1,000–50,000 Cr sweet spot), recently profitable (a short track record for a newly-listed company is fine — don't over-weight it), ROE, secular vs cyclical. If a hard knock-out fails → reject and stop here.
-3. **Read the documents the efficient way.** Follow the technique in `references/reading-the-docs.md` (opening CEO remarks, then Ctrl-F for Volume / Growth / CAPEX / Dividend / Capacity). Pull verbatim quotes as you go — you will need them for citations.
-4. **Fill gaps from authoritative public sources.** List the checklist datapoints the docs don't cover, then look them up per the "Data enrichment" section (screener.in, the company's official/IR website, BSE/NSE). Cite each with an as-of date and mark it as external.
-5. **Fill the checklist scorecard** — the ~34-row grid in `references/checklist-framework.md`. Each row: value, status (Pass / Watch / Fail), signal label, citation.
-6. **Build the quarter-over-quarter delivery track record** (if multiple concalls were given). What did management guide in earlier quarters, and did it happen? This is the single most powerful spin detector — method in `references/reading-the-docs.md`.
-7. **Write the bull case and bear case** — cited, signal-labelled.
-8. **Write the spin-vs-signal ledger** (backward: said vs delivered) **and capture the latest guidance/outlook** (forward: the *most recent* quarter's revenue/margin/capex/cash targets — what to track next quarter, discounted by the track record in the ledger).
-9. **Verdict + open questions.** A quality verdict (the framework's aim: businesses that can compound PAT ~25% CAGR), an opportunity-cost note vs. obvious peers if known, and the questions to Ctrl-F or ask on the next call. End with the timing hand-off line.
+2. **Detect the sector.** Identify which sector this business belongs to, then load the matching sector file from `references/sectors/` if one exists:
+   - `logistics-transport.md` — airlines, freight, express delivery, ports
+   - `manufacturing-b2b.md` — contract manufacturers, component suppliers
+   - `consumer-retail.md` — retail chains, QSR, D2C brands
+   - `banking-nbfc.md` — banks, NBFCs, microfinance (**read carefully — the generic checklist needs significant adjustment here**)
+   - `pharma.md` — formulations, US generics, API, CDMO
+   - `it-services.md` — IT services, BPO, digital transformation
+   If no sector file matches, proceed with the generic checklist and note the gap. The sector file supplements — never replaces — the generic checklist.
+3. **Run the gate (Initial Mental Checks).** Government ownership, market cap band (₹1,000–50,000 Cr sweet spot), recently profitable (a short track record for a newly-listed company is fine — don't over-weight it), ROE, secular vs cyclical. If a hard knock-out fails → reject and stop here.
+4. **Read the documents the efficient way.** Follow the technique in `references/reading-the-docs.md` (opening CEO remarks, then Ctrl-F for Volume / Growth / CAPEX / Dividend / Capacity). Pull verbatim quotes as you go — you will need them for citations.
+5. **Fill gaps from authoritative public sources.** List the checklist datapoints the docs don't cover, then look them up per the "Data enrichment" section (screener.in, the company's official/IR website, BSE/NSE). Cite each with an as-of date and mark it as external.
+6. **Fill the checklist scorecard** — the ~34-row grid in `references/checklist-framework.md`. Each row: value, status (Pass / Watch / Fail), signal label, citation.
+7. **Build the delivery track record** (if multiple concalls were given). Track two separate streams — both are spin detectors, but strategic misses are harder to disguise than financial ones:
+   - **Financial promises** — revenue, margin, and cash flow guidance vs actuals.
+   - **Strategy & capability commitments** — new plant/fleet/store commissioning, product launches, market entries, acquisitions. A factory either opened or it didn't.
+   Method in `references/reading-the-docs.md`.
+8. **Write the bull case and bear case** — cited, signal-labelled.
+9. **Write the promise-vs-delivery ledger** (backward: said vs delivered, split into Financial and Strategy & Capability tracks) **and capture the latest guidance/outlook** (forward: the *most recent* quarter's revenue/margin/capex/cash targets — what to track next quarter, discounted by the track record in the ledger).
+10. **Verdict + open questions.** A quality verdict (the framework's aim: businesses that can compound PAT ~25% CAGR), an opportunity-cost note vs. obvious peers if known, and the questions to Ctrl-F or ask on the next call. End with the timing hand-off line.
 
 **Verdict discipline (game of odds — see checklist-framework §10):** No company clears every point; *weigh how many clear* rather than rejecting on one or two misses. Two exceptions that override this and force a REJECT/WATCH regardless of the rest: a **gate hard-fail** (step 2), and **YoY PAT degrowth** (sales up YoY but PAT down YoY → track, don't own). Remember the checklist is ~20–25% of the real decision — present the qualitative business read alongside the scorecard, but leave final conviction and position sizing to the user.
 
@@ -98,6 +109,7 @@ Look these up, but stay disciplined.
 
 ## The framework (read before analyzing)
 
-- **`references/checklist-framework.md`** — the full checklist: Initial Mental Checks, the 13 consolidated pillars, the ~34-row scoring grid, the `FORMER > LATTER` priority hierarchy, the Ideal Business Model, danger-zone strategies, turnaround triggers, and sector seasonality. **Read this in full before filling the scorecard.**
-- **`references/reading-the-docs.md`** — how to read the documents efficiently, how to separate spin from signal, the quarter-over-quarter guidance-vs-delivery method, and Indian-market accounting/governance tells (other income, exceptional items, CFO-vs-PAT, equity dilution, related-party, promoter pledging).
+- **`references/checklist-framework.md`** — the full checklist: Initial Mental Checks, the 13 consolidated pillars, the ~34-row scoring grid + Strategy & Capability rows, the `FORMER > LATTER` priority hierarchy, the Ideal Business Model, danger-zone strategies, turnaround triggers, and sector seasonality. **Read this in full before filling the scorecard.**
+- **`references/reading-the-docs.md`** — how to read the documents efficiently, how to separate spin from signal, the delivery-tracking method, analyst Q&A patterns, and Indian-market accounting/governance tells.
 - **`references/output-template.md`** — the exact markdown report structure to produce, with a worked example. **Match this format.**
+- **`references/sectors/`** — sector-specific lenses (logistics-transport, manufacturing-b2b, consumer-retail, banking-nbfc, pharma, it-services). Load the matching file in step 2.

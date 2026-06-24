@@ -12,7 +12,8 @@ judging those passages.
 4. Spin phrasebook — language patterns to flag
 5. What management *avoids* — silence as signal
 6. Indian-market accounting & governance tells
-7. Quality-of-earnings cross-checks
+7. Reading the analyst Q&A
+8. Quality-of-earnings cross-checks
 
 ---
 
@@ -124,7 +125,32 @@ Specific to Indian listed companies; check these for the bear case:
 
 ---
 
-## 7. Quality-of-earnings cross-checks
+## 7. Reading the analyst Q&A
+
+The Q&A section of a concall is the highest-signal part of the document. Analysts are paid to
+find holes — the questions they ask reveal where the market's doubts are.
+
+**Repeated probes = a real concern.** If two or more analysts ask about the same topic in the
+same call (cash conversion, a delayed project, a specific segment), that is not coincidence.
+The market has a concern management hasn't resolved convincingly. Surface it explicitly in
+the bear case.
+
+**Quality of the answer matters as much as the question.** Compare these:
+- Direct: "Receivables rose because of a one large customer's 60-day terms, which we expect to normalise in Q2." → Hard, hold management to it.
+- Deflecting: "We are working on it and will update in the next call." → Soft; flag the topic.
+- Non-answer: "Let's take it offline" or "That's commercially sensitive" for a routine question → Yellow flag; note the topic.
+
+**Management visibility on the call.** Who shows up tells you something:
+- **Promoter-CEO answering directly** — high accountability; they own the numbers they say.
+- **CFO-led call** — neutral; common for operationally mature companies.
+- **IR-only or junior management on a tough quarter** — flag it. Senior people hiding from a bad quarter is a governance tell.
+- **A new face appearing for the first time** (new CFO, new COO) — always probe the transition: Was it planned? Why now? Who left?
+
+**Analyst pushback as a signal.** When an analyst challenges a management claim ("but that doesn't reconcile with the cashflow statement...") and management holds its ground without a hard counter — note both the challenge and the response. The analyst has done the work; their pushback is free intelligence.
+
+---
+
+## 8. Quality-of-earnings cross-checks
 
 Quick reconciliations that catch most problems:
 

@@ -1,11 +1,11 @@
 # Output Template
 
 Produce the report in this structure and order. Every claim carries a citation;
-commentary-based claims carry a verbatim quote and a Hard/Soft/Spin label.
+commentary-based claims carry a verbatim quote and a Hard/Soft label.
 
 **Keep it tight.** This is a decision tool, not an essay — surface the verdict and the few
 things that actually move it. Concretely:
-- **Don't print all 34 scorecard rows.** Show a short financial snapshot, then list only the rows that are **Watch/Fail** (with citation + one-line why). State that the rest pass.
+- **Don't print all 38 scorecard rows.** Show a short financial snapshot, then list only the rows that are **Watch/Fail** (with citation + one-line why). State that the rest pass.
 - **Cap Bull and Bear at ~5 bullets each** — the most decision-relevant ones, one line each.
 - **One quote per claim, not three.** Trim management waffle to the operative phrase.
 - No restating the same point across sections. If the user wants the full grid or more depth, they'll ask.
@@ -43,25 +43,32 @@ Then the checklist verdict in one line, and **only the rows that warrant attenti
 
 | Checklist row | Value | Status | Signal | Citation |
 |---|---|---|---|---|
-| {only Watch/Fail rows} | … | Watch/Fail | Hard/Soft/Spin | … |
+| {only Watch/Fail rows} | … | Watch/Fail | Hard/Soft | … |
 
-*All other checklist rows: Pass.* (Full 34-row grid available on request.) Use `Not found in provided docs` only if a gap couldn't be filled via enrichment.
+*All other checklist rows: Pass.* (Full 38-row grid available on request.) Use `Not found in provided docs` only if a gap couldn't be filled via enrichment.
 
 ---
 
 ## 3. Bull Case  *(max ~5)*
 - **{claim}.** "{operative quote}" `[citation]` **[signal]**
 
-## 4. Bear Case  *(max ~5 — hunt the Soft/Spin-vs-Hard gap)*
+## 4. Bear Case  *(max ~5 — hunt the Soft-vs-Hard gap)*
 - **{claim / risk}.** "{operative quote}" `[citation]` **[signal]** — {one-line why}
 
 ---
 
 ## 5. Promise vs. Delivery
-*(The spin detector — backward-looking; only if multiple quarters provided. Merge guidance-tracking and spin here.)*
-| Management said (quote + cite) | What happened (number/quote + cite) | Verdict |
+*(Backward-looking — only if multiple quarters provided. Two tracks: financial numbers (which can be managed) and strategic commitments (which are harder to disguise).)*
+
+**Track A — Financial**
+| Management said | What happened | Verdict |
 |---|---|---|
-| "…" `[earlier QxFYxx]` | … `[later QxFYxx]` | Delivered / Pending / Gap |
+| Revenue / margin / cash guidance `[earlier QxFYxx]` | Actual result `[later QxFYxx]` | Delivered / Pending / Gap |
+
+**Track B — Strategy & Capability**
+| Announced | What happened | Verdict |
+|---|---|---|
+| Plant / fleet / store / product launch `[QxFYxx]` | Actual status — on time? at cost? `[QxFYxx]` | On track / Delayed / Dropped |
 
 ---
 
@@ -128,10 +135,16 @@ Govt ownership: None ✓ · Mcap ₹1,904 Cr (in band) ✓ · Recently profitabl
 - **Concentration + online disruption.** State-centric; online competition. `[Slide 29, pt 9]` **[Soft]**
 
 ## 5. Promise vs. Delivery
+
+**Track A — Financial**
 | Management said | What happened | Verdict |
 |---|---|---|
 | "~25% run rate going forward" `[Slide 29, pt 8]` | Check vs Q3FY23+ reported sales | Pending |
-| "Stores 88 → 150 by FY25" `[Slide 29, pt 6]` | Track store count each quarter | Pending |
+
+**Track B — Strategy & Capability**
+| Announced | What happened | Verdict |
+|---|---|---|
+| 88 → 150 stores by FY25 `[Slide 29, pt 6]` | Track store count each quarter | Pending |
 
 ## 6. Latest Guidance & Outlook *(Q2FY23 — to track)*
 - **Stores:** 88 → 150 by FY25 (~20-25% CAGR), new states (WB/UP/MP/Chhattisgarh) `[Slide 29, pts 6-7]`
