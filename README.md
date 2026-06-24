@@ -53,12 +53,6 @@ ai-equity-analyst/
     └── output-template.md            # exact report format + worked example
 ```
 
-## Credit
-
-The investment checklist encoded here is adapted from the **Investment Checklist workshop by
-Rajarshi Shome / Shome Partnership** (an educational initiative for retail investors). This
-skill operationalizes that framework; it does not reproduce the workshop materials.
-
 ## Disclaimer
 
 Research and education only. **Not SEBI-registered investment advice.** Always verify figures

@@ -1,9 +1,8 @@
 # The Investment Checklist Framework
 
-The fixed quality-investing framework this skill applies. Encoded from the source
-methodology (Rajarshi Shome / Shome Partnership workshop). **Aim of the whole exercise:
-find and hold businesses that can compound bottom line (PAT/EPS) at ~25% CAGR.** The
-checklist is a *rejection* engine first — it is meant to kill weak ideas fast and surface
+Find and hold businesses that can compound bottom line (PAT/EPS) at ~25% CAGR.
+
+The checklist is a *rejection* engine first — it is meant to kill weak ideas fast and surface
 the rare structurally strong, secular compounder.
 
 > The pointers MUST all be looked at together. No single row passes or fails a company; the
@@ -45,10 +44,10 @@ Run these first. A hard failure means reject and stop.
 | 14 | Quality of earnings | Clean — not propped by other income or exceptional items | No, but dirty earnings is a strike |
 | 15 | Moat | Can raise prices without losing volume; repeat customers | No, but no moat caps the thesis |
 
-### Hard rejection rules (from the worked examples)
+### Watchout for 
 
-- **YoY PAT degrowth is a reject — not a "watch".** If sales grew YoY but PAT *fell* YoY, the business added shareholder equity without adding earnings on it → the stock has no reason to re-rate. A *QoQ* dip can be excused by seasonality; a *YoY* PAT decline cannot. (This is exactly why the worked example rejected Electronics Mart India despite +32% YoY sales.) Track it, don't own it.
-- **Operating leverage must actually show up.** "If there's no sales growth, earnings growth has a limit. If there *is* sales growth, earnings growth must be *higher* than sales growth." PAT growing slower than sales = the operating-leverage story is failing regardless of the narrative.
+- **YoY Sales degrowth as well as YoY PAT degrowth is a reject — not a "watch".** A *QoQ* dip can be excused by seasonality; a *YoY* PAT decline cannot. Track it, don't own it.
+- **Operating leverage must actually show up.** "If there's no sales growth, earnings growth has a limit. If there *is* sales growth, earnings growth must be *higher* than sales growth." PAT growing slower than sales = the operating-leverage story is not there yet, regardless of the narrative.
 
 ### Note on the growth/ROE/dividend formula
 

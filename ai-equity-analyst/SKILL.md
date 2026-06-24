@@ -55,8 +55,7 @@ to recall may be used *only* for the initial gate sanity-check, and must be labe
    - **Hard** — a reported number, or a specific commitment with a number/date management can be held to next quarter.
    - **Soft** — qualitative, forward-looking, or hedged guidance ("we are confident demand will recover").
    - **Spin** — narrative with no verifiable anchor; optimism without a metric.
-4. **Reject fast.** This is a *rejection* tool. If the initial gate fails hard (government-owned, market cap outside the band, loss-making, structurally low ROE), say so, give the reason, and stop — do not write a full bull/bear on a business the checklist has already failed. Mirror the source discipline: "Do not waste time going deeper when the checklist is failing."
-5. **Bull is for the business; bear hunts the gap.** The bull case states the quality strengths. The bear case actively hunts the gap between **Soft/Spin** commentary and **Hard** delivery — guidance that didn't materialize, margins claimed but not seen in OPM, "growth" that is price hikes not volume, PAT propped by other income, CFO diverging from PAT, ROE diluted by equity raises.
+4. **Bull is for the business; bear hunts the gap.** The bull case states the quality strengths. The bear case actively hunts the gap between **Soft/Spin** commentary and **Hard** delivery — guidance that didn't materialize, margins claimed but not seen in OPM, "growth" that is price hikes not volume, PAT propped by other income, CFO diverging from PAT, ROE diluted by equity raises.
 
 ## Workflow
 

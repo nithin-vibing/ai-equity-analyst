@@ -3,8 +3,6 @@
 Produce the report in this exact markdown structure and order. Every claim carries a
 citation; commentary-based claims carry a verbatim quote and a Hard/Soft/Spin label.
 
-If the gate (§2 of the checklist) hard-fails, stop after the **Gate Check** section with a
-`REJECTED EARLY` banner and the reason — do not write the full bull/bear.
 
 ---
 
@@ -29,8 +27,6 @@ If the gate (§2 of the checklist) hard-fails, stop after the **Gate Check** sec
 | Profitable last 5–7 yrs | … | Pass/Fail | … |
 | ROE level | … | Pass/Watch/Fail | … |
 | Secular vs cyclical | … | Pass/Watch | … |
-
-{If any hard knock-out fails: **🚫 REJECTED EARLY — {reason}.** Stop here.}
 
 ---
 
