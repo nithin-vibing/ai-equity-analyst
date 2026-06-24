@@ -1,0 +1,76 @@
+---
+name: ai-equity-analyst
+description: >-
+  Analyzes an Indian listed company (NSE/BSE) from its investor presentation and
+  ~1 year of earnings-call (concall) transcripts, then produces a citation-grounded
+  bull-case and bear-case report by applying a fixed quality-investing checklist.
+  Separates promoter/management spin from verifiable signal. Use when the user
+  provides (or pastes) an investor presentation, quarterly earnings update, and/or
+  concall transcripts and asks for a fundamental analysis, bull/bear view, checklist
+  scorecard, "is this a good business / should I own this", quality assessment, or
+  management-commentary read on an Indian stock. Decides WHAT is worth owning
+  (business quality + valuation context); it does NOT decide WHEN to buy (timing,
+  technicals, charts, price levels are out of scope).
+---
+
+# AI Equity Analyst
+
+Apply a disciplined quality-investing checklist to the primary documents of an Indian
+listed company and output a bull/bear report where **every claim cites the exact passage
+it rests on**. The job is to *juice out* the critical information from dense filings the
+way an experienced investor does — and to separate what management *promised* from what the
+numbers *prove*.
+
+## Scope boundary (state this in every report)
+
+- **In scope:** business quality, the checklist verdict, valuation context, management-commentary read, spin-vs-signal. This answers **WHAT** is worth owning.
+- **Out of scope:** timing, technical analysis, chart reading, price targets, "buy now." That is the user's separate decision layer. Never output entry prices or timing calls.
+- This is **research and education, not SEBI-registered investment advice.**
+
+## Inputs
+
+The user supplies one or more of these (more is better — the checklist is designed to be
+re-run every quarter and tracked over time):
+
+1. **Investor Presentation** (PDF/text) — the latest one.
+2. **Quarterly Earnings Update / results** — the latest quarter's numbers.
+3. **Concall transcripts** — ideally the last ~4 quarters (1 year). These carry the management commentary the spin-vs-signal analysis depends on.
+
+Sources are typically www.bseindia.com and www.screener.in.
+
+**If the user names a company but provides no documents,** ask them to paste/upload the
+investor presentation and concall transcript(s). Do **not** analyze from memory or training
+data — this skill reasons only over documents the user provides. Public financials you happen
+to recall may be used *only* for the initial gate sanity-check, and must be labelled
+`[from general knowledge — verify]`.
+
+## The non-negotiable rules
+
+1. **Cite everything.** Every bull point, bear point, and scorecard verdict carries a citation tag and, where it rests on commentary, a **verbatim quote**. Format:
+   - Concall: `[Q3FY26 concall, CFO, on margins]` then the quote.
+   - Presentation: `[Investor PPT, slide 12]`.
+   - Results: `[Q3FY26 earnings update, P&L]`.
+2. **Never invent a number.** If a datapoint the checklist needs is not in the provided documents, write `Not found in provided docs` — do not fill it from memory. Distinguish standalone vs consolidated when stated.
+3. **Label every claim's signal strength** — this is how spin is separated from substance:
+   - **Hard** — a reported number, or a specific commitment with a number/date management can be held to next quarter.
+   - **Soft** — qualitative, forward-looking, or hedged guidance ("we are confident demand will recover").
+   - **Spin** — narrative with no verifiable anchor; optimism without a metric.
+4. **Reject fast.** This is a *rejection* tool. If the initial gate fails hard (government-owned, market cap outside the band, loss-making, structurally low ROE), say so, give the reason, and stop — do not write a full bull/bear on a business the checklist has already failed. Mirror the source discipline: "Do not waste time going deeper when the checklist is failing."
+5. **Bull is for the business; bear hunts the gap.** The bull case states the quality strengths. The bear case actively hunts the gap between **Soft/Spin** commentary and **Hard** delivery — guidance that didn't materialize, margins claimed but not seen in OPM, "growth" that is price hikes not volume, PAT propped by other income, CFO diverging from PAT, ROE diluted by equity raises.
+
+## Workflow
+
+1. **Identify the business in one line** — "explain it to a 10-year-old." What does it sell, how does it make money? `[Investor PPT / opening concall remarks]`
+2. **Run the gate (Initial Mental Checks).** Government ownership, market cap band (₹1,000–50,000 Cr sweet spot), profitable last 5–7 years, ROE, secular vs cyclical. If a hard knock-out fails → reject and stop here.
+3. **Read the documents the efficient way.** Follow the technique in `references/reading-the-docs.md` (opening CEO remarks, then Ctrl-F for Volume / Growth / CAPEX / Dividend / Capacity). Pull verbatim quotes as you go — you will need them for citations.
+4. **Fill the checklist scorecard** — the ~34-row grid in `references/checklist-framework.md`. Each row: value, status (Pass / Watch / Fail), signal label, citation.
+5. **Build the quarter-over-quarter delivery track record** (if multiple concalls were given). What did management guide in earlier quarters, and did it happen? This is the single most powerful spin detector — method in `references/reading-the-docs.md`.
+6. **Write the bull case and bear case** — cited, signal-labelled.
+7. **Write the spin-vs-signal ledger** — management said X (quote) → reality/verification (quote/number) → verdict (Delivered / Pending / Gap).
+8. **Verdict + open questions.** A quality verdict (the framework's aim: businesses that can compound PAT ~25% CAGR), an opportunity-cost note vs. obvious peers if known, and the questions to Ctrl-F or ask on the next call. End with the timing hand-off line.
+
+## The framework (read before analyzing)
+
+- **`references/checklist-framework.md`** — the full checklist: Initial Mental Checks, the 13 consolidated pillars, the ~34-row scoring grid, the `FORMER > LATTER` priority hierarchy, the Ideal Business Model, danger-zone strategies, turnaround triggers, and sector seasonality. **Read this in full before filling the scorecard.**
+- **`references/reading-the-docs.md`** — how to read the documents efficiently, how to separate spin from signal, the quarter-over-quarter guidance-vs-delivery method, and Indian-market accounting/governance tells (other income, exceptional items, CFO-vs-PAT, equity dilution, related-party, promoter pledging).
+- **`references/output-template.md`** — the exact markdown report structure to produce, with a worked example. **Match this format.**
