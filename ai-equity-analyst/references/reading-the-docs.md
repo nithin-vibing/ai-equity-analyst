@@ -20,6 +20,8 @@ judging those passages.
 
 You are juicing the documents, not reading them cover to cover.
 
+> **Image-only / scanned decks:** if a PDF's text extraction returns almost nothing, it's an image-based deck (slides exported as pictures). Don't skip it — **read the PDF pages as images** (the file/Read tool renders PDF pages visually; you can read the text, charts, and tables directly). If the environment has no vision-PDF support, fall back to OCR (`pdftoppm`/ImageMagick → PNG, then `tesseract`). Investor PPTs are often image-only, and they carry the segment, capacity, shareholding, and guidance slides — worth the extra step.
+
 1. **Investor Presentation first** — it's the management's own framing. Note the business model, segments, capacity, guidance slides, and any "vision/targets" slide. Treat targets as **Soft** until proven.
 2. **Concall — opening remarks (CEO/MD)** — the narrative for the quarter. This is where the spin is densest.
 3. **`Ctrl-F` the concall** for the high-signal keywords and read the surrounding lines:
