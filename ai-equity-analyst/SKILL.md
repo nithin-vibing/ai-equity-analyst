@@ -59,7 +59,8 @@ it. If web access isn't available, fall back to `Not found in provided docs`.
    - **Hard** — a reported number, or a specific commitment with a number/date management can be held to next quarter.
    - **Soft** — qualitative, forward-looking, or hedged guidance ("we are confident demand will recover").
    - **Spin** — narrative with no verifiable anchor; optimism without a metric.
-4. **Bull is for the business; bear hunts the gap.** The bull case states the quality strengths. The bear case actively hunts the gap between **Soft/Spin** commentary and **Hard** delivery — guidance that didn't materialize, margins claimed but not seen in OPM, "growth" that is price hikes not volume, PAT propped by other income, CFO diverging from PAT, ROE diluted by equity raises.
+4. **Characterise management tone explicitly.** Every report opens with a one-line tone read: *Extraordinarily optimistic / Cautiously optimistic / Defensive / Evasive / Neutral* — and a sentence on whether the numbers back it up. This is the first judgment the reader should see.
+5. **Bull is for the business; bear hunts the gap.** The bull case states the quality strengths. The bear case actively hunts the gap between **Soft/Spin** commentary and **Hard** delivery — guidance that didn't materialize, margins claimed but not seen in OPM, "growth" that is price hikes not volume, PAT propped by other income, CFO diverging from PAT, ROE diluted by equity raises.
 
 ## Workflow
 

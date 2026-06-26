@@ -23,6 +23,8 @@ things that actually move it. Concretely:
 
 > *What they do, in one line (explain-to-a-10-year-old):* {…} `[citation]`
 
+**Management tone:** {Extraordinarily optimistic / Cautiously optimistic / Defensive / Evasive / Neutral} — {one sentence: what's driving the tone and whether the numbers back it up}
+
 ---
 
 ## 1. Gate Check — Initial Mental Checks
@@ -74,11 +76,13 @@ Then the checklist verdict in one line, and **only the rows that warrant attenti
 
 ## 6. Latest Guidance & Outlook
 *(Forward-looking — the **most recent** quarter's guidance only. This is what to track next quarter; pair it against §5's track record to judge how much to trust it.)*
+
+{One paragraph: the forward story in plain prose — where management says the business is going, the headline targets, and the one or two mechanisms they're betting on. Write it the way a sharp analyst would summarise it to a colleague. Specific numbers woven in. End with a single sentence on how much to trust it, given the §5 track record.}
+
 - **Revenue / growth:** {latest number or range} `[latest QxFYxx]`
 - **Margins / PAT:** {latest} `[cite]`
 - **Expansion / capex / capacity:** {latest plan + timeline} `[cite]`
 - **Other targets:** {debt, cash flow, mix, exports, etc.} `[cite]`
-- **Strategic priorities & tone:** {what they're emphasising; how firm vs hedged — and how much to discount it given the §5 track record}
 
 ---
 
